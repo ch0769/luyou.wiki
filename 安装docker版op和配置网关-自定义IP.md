@@ -14,11 +14,14 @@ ip link set eth0 promisc on
 
 modprobe pppoe
 
-前面已经安装过的可以从下面命令开始
+
 
 docker network create -d macvlan --subnet=192.168.123.0/24 --gateway=192.168.123.1 -o parent=eth0 macnet
 
-docker run --restart always -d --network macnet --privileged nifreq/openwrt-aarch64:r20.03.11 /sbin/init
+之面已经安装过openwrt的的可以从下面命令开始
+
+docker run --restart always -d --network macnet --privileged unifreq/openwrt-aarch64:r20.02.15 /sbin/init
+
 
 2，再登录portainer管理页面，点container
 vi /etc/config/network，按i改网关信息，op的ip要改成跟主路由同网关，比如192.168.123.1和192.168.123.2，改好后依次按返回键，:wq保存退出。再点disconnect，在containers那勾选op 点restart重启op。

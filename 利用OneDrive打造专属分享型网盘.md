@@ -11,6 +11,8 @@ docker run -d \
 
 浏览器中输入  http://192.168.8.8:8086
 
+初始登陆密码 oneindex
+
 
 REFRESH_TOKEN：使用crontab进行token更新，默认0 * * * *，即每小时更新一次
 

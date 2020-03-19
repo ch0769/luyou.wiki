@@ -26,5 +26,7 @@ docker run --restart always -d --network macnet --privileged unifreq/openwrt-aar
 2，再登录portainer管理页面，点container
 vi /etc/config/network，按i改网关信息，op的ip要改成跟主路由同网关，比如192.168.123.1和192.168.123.2，改好后依次按返回键，:wq保存退出。再点disconnect，在containers那勾选op 点restart重启op。
 (部分op需手动复制粘贴以下两条，192.168.2.1改成你主路由ip。不复制进去就登陆不了op)
+
 option gateway '192.168.123.1'
+
 option dns '114.114.114.114 223.5.5.5'

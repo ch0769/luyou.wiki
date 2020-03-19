@@ -11,3 +11,7 @@ docker run -d \
 
 浏览器中输入http://192.168.8.8:8086即可见证奇迹
 
+
+REFRESH_TOKEN：使用crontab进行token更新，默认0 * * * *，即每小时更新一次
+
+REFRESH_CACHE：使用crontab进行缓存更新，默认*/10 * * * *，即每10分钟更新一次

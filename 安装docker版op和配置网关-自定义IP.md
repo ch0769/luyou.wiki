@@ -8,7 +8,7 @@ docker network create --subnet=192.168.123.1/16 docker-ice
 
 
 
-docker pull docker pull unifreq/openwrt-aarch64:r20.03.11
+docker pull unifreq/openwrt-aarch64:r20.03.11
 
 ip link set eth0 promisc on
 

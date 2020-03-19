@@ -20,7 +20,7 @@ docker network create -d macvlan --subnet=192.168.123.0/24 --gateway=192.168.123
 
 之面已经安装过openwrt的的可以从下面命令开始
 
-docker run --restart always -d --network macnet --privileged unifreq/openwrt-aarch64:r20.02.15 /sbin/init
+docker run --restart always -d --network macnet --privileged unifreq/openwrt-aarch64:20.03.11 /sbin/init
 
 
 2，再登录portainer管理页面，点container

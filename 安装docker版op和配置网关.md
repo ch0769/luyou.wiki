@@ -1,7 +1,8 @@
-下面的192.168.123.0和192.168.123.1改为你的主路由网段和ip。
+下面的192.168.123.0和192.168.123.1改为你的主路由网段和ip。 操作固件 nifreq/openwrt-aarch64:r20.03.11
 ，方法一:（从服务器下载镜像并部署）
 登armbian的ssh，执行：
-docker pull kanshudj/n1-openwrtgateway:r9.8.5
+
+docker pull docker pull unifreq/openwrt-aarch64:r20.03.11
 ip link set eth0 promisc on
 modprobe pppoe
 docker network create -d macvlan --subnet=192.168.123.0/24 --gateway=192.168.123.1 -o parent=eth0 macnet

@@ -14,6 +14,7 @@ ip link set eth0 promisc on
 
 modprobe pppoe
 
+前面已经安装过的可以从下面命令开始
 
 docker network create -d macvlan --subnet=192.168.123.0/24 --gateway=192.168.123.1 -o parent=eth0 macnet
 

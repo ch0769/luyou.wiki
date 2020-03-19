@@ -9,7 +9,7 @@ docker run -d \
   lstcml/oneindex
 
 
-浏览器中输入http://192.168.8.8:8086即可见证奇迹
+浏览器中输入  http://192.168.8.8:8086
 
 
 REFRESH_TOKEN：使用crontab进行token更新，默认0 * * * *，即每小时更新一次

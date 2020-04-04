@@ -22,7 +22,9 @@ docker network create -d macvlan --subnet=192.168.123.0/24 --gateway=192.168.123
 
 
 docker run --restart always -d --network macnet --privileged unifreq/openwrt-aarch64:r20.03.11 /sbin/init
+
 已经升级到aarch64:r20.03.19并估计ip为192.168.123.5
+
 docker run --restart always -d --network macnet --privileged --ip=192.168.123.5 unifreq/openwrt-aarch64:r20.03.19 /sbin/init
 
 2，再登录portainer管理页面，点container

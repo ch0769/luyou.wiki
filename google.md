@@ -34,11 +34,21 @@ clashr
 
 https://github.com/frainzy1477/clashr...
 
-一键脚本
+一键脚本教程
+
+https://merlinblog.xyz/
+
+一键生成
 
 https://bianyuan.xyz/
 
 https://sub.dleris.best/
+
+https://gfwsb.114514.best/
+
+
+
+
 
 ssr生成
 

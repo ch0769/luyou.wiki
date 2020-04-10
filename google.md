@@ -40,6 +40,11 @@ https://bianyuan.xyz/
 
 https://sub.dleris.best/
 
+ssr生成
+
+https://api.dler.io/sub?target=clashr&url=https%3A%2F%2Fraw.githubusercontent.com%2Fssrsub%2Fssr%2Fmaster%2Fssrsub
+
+
 surgio地址
 
 https://surgio.royli.dev/

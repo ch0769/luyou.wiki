@@ -32,7 +32,7 @@ docker run --restart always -d --network macnet --privileged unifreq/openwrt-aar
 
 unifreq/openwrt-aarch64:r20.04.08 并固定ip为192.168.123.6
 
-docker run --restart always -d --network macnet --privileged --ip=192.168.123.6 unifreq/openwrt-aarch64:r20.04.08 /sbin/init
+docker run --restart always -d --network macnet --privileged --ip=192.168.123.4 unifreq/openwrt-aarch64:r20.04.08 /sbin/init
 
 docker run --restart always -d --network macnet --privileged --ip=192.168.123.5 unifreq/openwrt-aarch64:r20.03.19 /sbin/init
 

@@ -12,7 +12,7 @@ docker pull unifreq/openwrt-aarch64:r20.03.11
 
 新版
 
-docker pull unifreq/openwrt-aarch64:r20.03.19
+docker pull unifreq/openwrt-aarch64:r20.07.20
 
 ip link set eth0 promisc on
 

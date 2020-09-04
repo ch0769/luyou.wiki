@@ -25,14 +25,14 @@ docker network create -d macvlan --subnet=192.168.123.0/24 --gateway=192.168.123
 之面已经安装过openwrt的的可以从下面命令开始
 
 
-docker run --restart always -d --network macnet --privileged unifreq/openwrt-aarch64:r20.03.11 /sbin/init
+docker run --restart always -d --network macnet --privileged unifreq/openwrt-aarch64:r20.07.20 /sbin/init
 
 已经升级到aarch64:r20.03.19并固定ip为192.168.123.5
 
 
-unifreq/openwrt-aarch64:r20.04.08 并固定ip为192.168.123.4
+unifreq/openwrt-aarch64:r20.04.08 并固定ip为192.168.123.2
 
-docker run --restart always -d --network macnet --privileged --ip=192.168.123.4 unifreq/openwrt-aarch64:r20.04.08 /sbin/init
+docker run --restart always -d --network macnet --privileged --ip=192.168.123.2 unifreq/openwrt-aarch64:r20.07.20 /sbin/init
 
 docker run --restart always -d --network macnet --privileged --ip=192.168.123.5 unifreq/openwrt-aarch64:r20.03.19 /sbin/init
 
